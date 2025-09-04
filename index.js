@@ -44,8 +44,8 @@ async function requestFaucetTokens() {
   } catch (error) {
     console.error(`[${timestamp}] Error requesting tokens:`, {
       message: error.message,
-      status: error.response?.status,
-      data: error.response?.data
+      status: error.response && error.response.status,
+      data: error.response && error.response.data
     });
   }
 }
